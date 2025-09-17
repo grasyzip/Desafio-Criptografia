@@ -1,4 +1,4 @@
-# Explicação do algoritmo matemático e funções utilizadas;
+# Explicação do algoritmo matemático e funções utilizadas
 
 O RC4 é um algoritmo de criptografia de fluxo simétrico que opera através da geração de um fluxo pseudoaleatório de bytes (keystream) combinado com o texto original através da operação XOR. Sua estrutura matemática pode ser dividida em três componentes principais: inicialização do estado, permutação com a chave e geração do fluxo cifrante.
 
