@@ -1,0 +1,14 @@
+C:\Users\kili1\OneDrive\Desktop\desafioasenjo\desafiocripto\desafiocripto\bin\Debug\net8.0\desafiocripto.exe
+C:\Users\kili1\OneDrive\Desktop\desafioasenjo\desafiocripto\desafiocripto\bin\Debug\net8.0\desafiocripto.deps.json
+C:\Users\kili1\OneDrive\Desktop\desafioasenjo\desafiocripto\desafiocripto\bin\Debug\net8.0\desafiocripto.runtimeconfig.json
+C:\Users\kili1\OneDrive\Desktop\desafioasenjo\desafiocripto\desafiocripto\bin\Debug\net8.0\desafiocripto.dll
+C:\Users\kili1\OneDrive\Desktop\desafioasenjo\desafiocripto\desafiocripto\bin\Debug\net8.0\desafiocripto.pdb
+C:\Users\kili1\OneDrive\Desktop\desafioasenjo\desafiocripto\desafiocripto\obj\Debug\net8.0\desafiocripto.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kili1\OneDrive\Desktop\desafioasenjo\desafiocripto\desafiocripto\obj\Debug\net8.0\desafiocripto.AssemblyInfoInputs.cache
+C:\Users\kili1\OneDrive\Desktop\desafioasenjo\desafiocripto\desafiocripto\obj\Debug\net8.0\desafiocripto.AssemblyInfo.cs
+C:\Users\kili1\OneDrive\Desktop\desafioasenjo\desafiocripto\desafiocripto\obj\Debug\net8.0\desafiocripto.csproj.CoreCompileInputs.cache
+C:\Users\kili1\OneDrive\Desktop\desafioasenjo\desafiocripto\desafiocripto\obj\Debug\net8.0\desafiocripto.dll
+C:\Users\kili1\OneDrive\Desktop\desafioasenjo\desafiocripto\desafiocripto\obj\Debug\net8.0\refint\desafiocripto.dll
+C:\Users\kili1\OneDrive\Desktop\desafioasenjo\desafiocripto\desafiocripto\obj\Debug\net8.0\desafiocripto.pdb
+C:\Users\kili1\OneDrive\Desktop\desafioasenjo\desafiocripto\desafiocripto\obj\Debug\net8.0\desafiocripto.genruntimeconfig.cache
+C:\Users\kili1\OneDrive\Desktop\desafioasenjo\desafiocripto\desafiocripto\obj\Debug\net8.0\ref\desafiocripto.dll
